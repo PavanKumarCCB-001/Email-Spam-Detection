@@ -1,0 +1,4 @@
+# Keep app-specific caches out of git
+.streamlit/
+*.log
+
